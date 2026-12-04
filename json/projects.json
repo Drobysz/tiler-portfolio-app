@@ -1,54 +1,308 @@
 [
     {
-        "name": "Pose d’un parquet dans une pièce de vie",
-        "tags": ["12m x 12m", "bois", "parquet"],
-        "type": "parquet",
+        "name": "Salle de bain à bandeau lumineux",
+        "tags": [
+            "30x90 cm",
+            "faïence",
+            "effet parquet"
+        ],
+        "type": "Faïence",
         "id": "project1",
-        "date": "23/08/26",
+        "date": "01/12/25",
         "cover_img_url": "/covers/proj1.jpg",
         "mobile_cover_img_url": "/covers/proj1-mobile.jpg",
         "gallery": [],
-        "cover_description": "Pose d’un parquet en bois pour créer un sol chaleureux, régulier et durable.",
-        "description": "",
-        "dimensions": "12m x 12m"
+        "cover_description": "Faïences blanches et décorées, sol effet parquet et bandeau lumineux toute hauteur.",
+        "description": "À Crottet, cette salle de bain associe des faïences 30x90 cm blanches et décorées à un sol effet parquet en carreaux 20x120 cm posés à joints décalés. Un bandeau lumineux intégré sur toute la hauteur structure l’espace.",
+        "dimensions": ""
     },
     {
-        "name": "Habillage mural avec panneaux décoratifs",
-        "tags": ["45m x 23m", "bois", "panneaux"],
-        "type": "Panneaux décoratifs",
+        "name": "Salle de bain avec hammam",
+        "tags": [
+            "hammam",
+            "Marazzi",
+            "pose verticale"
+        ],
+        "type": "Carrelage",
         "id": "project2",
-        "date": "16/08/26",
+        "date": "01/11/25",
         "cover_img_url": "/covers/proj2.jpg",
         "mobile_cover_img_url": "/covers/proj2-mobile.jpg",
         "gallery": [],
-        "cover_description": "Installation de panneaux décoratifs en bois pour apporter du relief et du caractère à l’espace.",
-        "description": "",
-        "dimensions": "45m x 23m"
+        "cover_description": "Salle de bain sur mesure avec hammam intégré, banc chauffant et pose verticale.",
+        "description": "À Thoissey, cette salle de bain sur mesure dissimule un hammam avec banc chauffant derrière le mur de la vasque. Le carrelage Marazzi est posé à la verticale, avec un soin particulier pour les finitions en milieu humide.",
+        "dimensions": ""
     },
     {
-        "name": "Pose de faïence murale",
-        "tags": ["8m x 8m", "céramique", "faïence"],
-        "type": "Faïence",
+        "name": "Salle de bain épurée en rouge",
+        "tags": [
+            "10x10 cm",
+            "carrelage",
+            "salle de bain"
+        ],
+        "type": "Carrelage",
         "id": "project3",
-        "date": "08/08/26",
+        "date": "01/04/25",
         "cover_img_url": "/covers/proj3.jpg",
         "mobile_cover_img_url": "/covers/proj3-mobile.jpg",
         "gallery": [],
-        "cover_description": "Pose soignée de faïence avec des alignements précis et des finitions propres.",
-        "description": "",
-        "dimensions": "8m x 8m"
+        "cover_description": "Carreaux rouges 10x10 autour d’une baignoire blanche, pour un style épuré et chaud.",
+        "description": "Dans le secteur de Belleville-sur-Saône, des carreaux rouges 10x10 cm habillent le sol et se retrouvent aux murs autour d’une baignoire blanche. La régularité du format et la précision des joints soulignent les lignes.",
+        "dimensions": ""
     },
     {
-        "name": "Pose de carrelage extérieur",
-        "tags": ["12m x 6m", "grès cérame", "carrelage"],
-        "type": "Carrelage",
+        "name": "Les Halles de Mâcon",
+        "tags": [
+            "pierre d’Inde",
+            "ép. 3 cm",
+            "pose décalée"
+        ],
+        "type": "Pierre naturelle",
         "id": "project4",
-        "date": "02/08/26",
+        "date": "30/11/24",
         "cover_img_url": "/covers/proj4.jpg",
         "mobile_cover_img_url": "/covers/proj4-mobile.jpg",
         "gallery": [],
-        "cover_description": "Réalisation d’un sol carrelé extérieur avec une pose régulière et des joints soignés.",
-        "description": "",
-        "dimensions": "12m x 6m"
+        "cover_description": "Pose de pierres d’Inde sous la verrière des Halles de Mâcon, en pose décalée.",
+        "description": "Aux Halles de Mâcon, l’espace sous verrière qui dessert les boutiques a été revêtu de pierres d’Inde de 3 cm d’épaisseur. Après un ragréage, elles ont été collées en décalé d’une demi-pierre.",
+        "dimensions": ""
+    },
+    {
+        "name": "Terrasse en damier diagonal",
+        "tags": [
+            "20x20 cm",
+            "damier",
+            "diagonale"
+        ],
+        "type": "Carrelage",
+        "id": "project5",
+        "date": "01/05/24",
+        "cover_img_url": "/covers/proj5.jpg",
+        "mobile_cover_img_url": "/covers/proj5-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Terrasse en damier posé en diagonale, avec tapis central, frise et entourage droit.",
+        "description": "À Charnay-lès-Mâcon, des carreaux 20x20 cm ont été collés en damier et en diagonale. Le tapis central est encadré d’une frise et d’un entourage droit, une pose qui demande beaucoup de minutie.",
+        "dimensions": ""
+    },
+    {
+        "name": "Salle de bain aux hexagones",
+        "tags": [
+            "30x90 cm",
+            "hexagonal",
+            "grès cérame"
+        ],
+        "type": "Faïence",
+        "id": "project6",
+        "date": "01/05/24",
+        "cover_img_url": "/covers/proj6.jpg",
+        "mobile_cover_img_url": "/covers/proj6-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Faïence beige grand format et carreaux hexagonaux à motifs végétaux.",
+        "description": "À Bey, des carreaux en grès cérame rectifié 30x90 cm beige clair habillent les murs. Le sol et certaines parois reçoivent des hexagones à feuillages verts, posés avec un système d’étanchéité.",
+        "dimensions": ""
+    },
+    {
+        "name": "Salle de bain colorée à Bey",
+        "tags": [
+            "grès cérame",
+            "motifs",
+            "douche"
+        ],
+        "type": "Faïence",
+        "id": "project7",
+        "date": "01/03/24",
+        "cover_img_url": "/covers/proj7.jpg",
+        "mobile_cover_img_url": "/covers/proj7-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Salle de bain et toilettes en carreaux blancs rehaussés de décors colorés.",
+        "description": "À Bey, la salle de bain et les toilettes associent des carreaux blancs posés à l’horizontale à des bandes et panneaux décorés de ronds et de carrés colorés, repris dans la douche. Les équipements noirs apportent le contraste.",
+        "dimensions": ""
+    },
+    {
+        "name": "Cuisine à découpe arrondie",
+        "tags": [
+            "carreaux de ciment",
+            "effet pierre",
+            "découpe"
+        ],
+        "type": "Carrelage",
+        "id": "project8",
+        "date": "01/02/24",
+        "cover_img_url": "/covers/proj8.jpg",
+        "mobile_cover_img_url": "/covers/proj8-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Sol de cuisine effet carreaux de ciment, délimité par une découpe arrondie.",
+        "description": "À Grièges, le sol de la cuisine marie des carreaux effet carreaux de ciment aux motifs variés et de grands carreaux ton pierre. Une délimitation arrondie, découpée avec soin, assure la transition entre les espaces.",
+        "dimensions": ""
+    },
+    {
+        "name": "Rénovation avec douche italienne",
+        "tags": [
+            "grès cérame",
+            "effet pierre",
+            "douche"
+        ],
+        "type": "Carrelage",
+        "id": "project9",
+        "date": "01/01/24",
+        "cover_img_url": "/covers/proj9.jpg",
+        "mobile_cover_img_url": "/covers/proj9-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Rénovation complète d’une salle de bain en grès cérame, avec douche italienne.",
+        "description": "À Mâcon, la salle de bain a été entièrement rénovée en grès cérame, avec une douche à l’italienne et un sol effet pierre dans des tons naturels assortis au reste de la pièce.",
+        "dimensions": ""
+    },
+    {
+        "name": "Sol bicolore avec découpe",
+        "tags": [
+            "effet bois",
+            "motifs",
+            "découpe"
+        ],
+        "type": "Carrelage",
+        "id": "project10",
+        "date": "01/12/23",
+        "cover_img_url": "/covers/proj10.jpg",
+        "mobile_cover_img_url": "/covers/proj10-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Transition découpée entre carreaux à motifs géométriques et carreaux effet bois.",
+        "description": "À Charnay-lès-Mâcon, toute la difficulté consistait à raccorder avec fluidité des carreaux à motifs géométriques colorés et des carreaux effet bois. La découpe minutieuse unifie l’espace.",
+        "dimensions": ""
+    },
+    {
+        "name": "Salle de bain aux accents bois",
+        "tags": [
+            "grès cérame",
+            "effet bois",
+            "grand format"
+        ],
+        "type": "Faïence",
+        "id": "project11",
+        "date": "01/11/23",
+        "cover_img_url": "/covers/proj11.jpg",
+        "mobile_cover_img_url": "/covers/proj11-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Grands carreaux beiges, bandes effet bois multicolore et sol imitation bois.",
+        "description": "À Romanèche-Thorins, les murs reçoivent de grands carreaux beiges à joints alignés, rythmés par des bandes verticales effet bois aux nuances de bleu. Le sol en grands carreaux imitation bois réchauffe la pièce.",
+        "dimensions": ""
+    },
+    {
+        "name": "Crédence de cuisine effet 3D",
+        "tags": [
+            "hexagonal",
+            "crédence",
+            "cuisine"
+        ],
+        "type": "Faïence",
+        "id": "project12",
+        "date": "01/11/23",
+        "cover_img_url": "/covers/proj12.jpg",
+        "mobile_cover_img_url": "/covers/proj12-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Crédence hexagonale à effet 3D et sol en grands carreaux dans une cuisine.",
+        "description": "À Châtillon-sur-Chalaronne, des carreaux hexagonaux à motifs géométriques créent un relief visuel derrière les meubles noirs. Au sol, de grands carreaux assortis sont posés droit, à joints fins.",
+        "dimensions": ""
+    },
+    {
+        "name": "Terrasse et margelles de piscine",
+        "tags": [
+            "90x90 cm",
+            "grès cérame",
+            "piscine"
+        ],
+        "type": "Carrelage",
+        "id": "project13",
+        "date": "01/09/23",
+        "cover_img_url": "/covers/proj13.jpg",
+        "mobile_cover_img_url": "/covers/proj13-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Terrasse en grès cérame grand format avec margelles de piscine arrondies.",
+        "description": "À Laizé, des carreaux clairs en grès cérame 90x90 cm couvrent la terrasse. Les margelles de piscine, façonnées en arrondi dans le même matériau, créent un ensemble homogène et facile à entretenir.",
+        "dimensions": ""
+    },
+    {
+        "name": "Salon en pierre naturelle",
+        "tags": [
+            "pierre d’Égypte",
+            "salon",
+            "sol"
+        ],
+        "type": "Pierre naturelle",
+        "id": "project14",
+        "date": "01/06/23",
+        "cover_img_url": "/covers/proj14.jpg",
+        "mobile_cover_img_url": "/covers/proj14-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Sol en pierre naturelle d’Égypte dans un salon rustique aux murs de brique.",
+        "description": "À Francheleins, un sol en pierre naturelle d’Égypte préserve le charme rustique du salon et s’accorde avec la brique apparente. La surface a été nivelée et préparée avec une sous-couche avant la pose.",
+        "dimensions": ""
+    },
+    {
+        "name": "Carrelage gris cuisine et salon",
+        "tags": [
+            "gris",
+            "grand format",
+            "crédence"
+        ],
+        "type": "Carrelage",
+        "id": "project15",
+        "date": "01/06/23",
+        "cover_img_url": "/covers/proj15.jpg",
+        "mobile_cover_img_url": "/covers/proj15-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Carrelage gris moderne pour le salon, la cuisine et sa crédence.",
+        "description": "À Bey, la pose couvre le salon, la cuisine et sa crédence. Le gris clair du séjour met en valeur le mobilier coloré, tandis qu’un gris plus foncé accompagne les meubles en bois de la cuisine.",
+        "dimensions": ""
+    },
+    {
+        "name": "Terrasse sur plots effet bois",
+        "tags": [
+            "grès cérame",
+            "effet bois",
+            "plots"
+        ],
+        "type": "Carrelage",
+        "id": "project16",
+        "date": "01/05/23",
+        "cover_img_url": "/covers/proj16.jpg",
+        "mobile_cover_img_url": "/covers/proj16-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Rénovation d’une terrasse sur plots avec des carreaux en grès cérame effet bois.",
+        "description": "À Charnay-lès-Mâcon, des carreaux en grès cérame effet bois ont été posés sur plots, à joints décalés. Sans collage, la pose évite le risque de fissuration et offre l’aspect du bois avec la résistance du grès.",
+        "dimensions": ""
+    },
+    {
+        "name": "Terrasse en carrelage effet bois",
+        "tags": [
+            "effet bois",
+            "extérieur",
+            "joints décalés"
+        ],
+        "type": "Carrelage",
+        "id": "project17",
+        "date": "01/06/22",
+        "cover_img_url": "/covers/proj17.jpg",
+        "mobile_cover_img_url": "/covers/proj17-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Terrasse extérieure effet bois, résistante aux intempéries et facile à entretenir.",
+        "description": "À Flacé, la dalle béton a été soigneusement préparée avant la pose d’un carrelage effet bois à joints décalés, façon parquet. Les finitions autour des piliers et des bordures s’intègrent à l’aménagement extérieur.",
+        "dimensions": ""
+    },
+    {
+        "name": "Sol effet béton et bois",
+        "tags": [
+            "effet béton",
+            "effet bois",
+            "joints décalés"
+        ],
+        "type": "Carrelage",
+        "id": "project18",
+        "date": "01/04/22",
+        "cover_img_url": "/covers/proj18.jpg",
+        "mobile_cover_img_url": "/covers/proj18-mobile.jpg",
+        "gallery": [],
+        "cover_description": "Sol intérieur mêlant béton gris et bois, posé à joints décalés.",
+        "description": "À Romanèche-Thorins, un carrelage mêlant les effets béton gris et bois apporte une touche contemporaine et chaleureuse. La pose à joints décalés reproduit fidèlement l’aspect d’un parquet.",
+        "dimensions": ""
     }
 ]

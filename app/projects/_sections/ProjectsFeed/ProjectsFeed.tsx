@@ -4,6 +4,7 @@ import { GlidingImageBackground } from "@/components";
 import { SliderControls } from "./_components";
 import { useEffect, useState } from "react";
 import projects from "@/json/projects.json";
+import { SEO } from "@/helpers/seo";
 import { useWindowWidth } from "@/hooks/useWindowWidth";
 
 export const ProjectsFeed = ()=> {
@@ -55,6 +56,7 @@ export const ProjectsFeed = ()=> {
                         ? p.cover_img_url 
                         : p.mobile_cover_img_url
                     }
+                    img_alt={SEO.projectAlt(p)}
                     className="h-screen w-full"
                 >
                     <></>

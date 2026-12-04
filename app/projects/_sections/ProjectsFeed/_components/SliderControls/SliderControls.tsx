@@ -38,7 +38,7 @@ export const SliderControls = ({
                             />
                             
                             <ExtandableDescription 
-                                description={project.cover_description}
+                                description={project.description}
                                 isExtended={isExtended}
                             />
 
