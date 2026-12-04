@@ -26,7 +26,7 @@
         "name": "dimensions",
         "label": "Dimensions",
         "type": "text",
-        "placeholder": "30m x 30x"
+        "placeholder": "30m x 30m"
     },
     {
         "name": "description",
