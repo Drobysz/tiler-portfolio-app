@@ -3,7 +3,7 @@ export interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> 
     value?: string;
     label: string;
     name: string;
-    error?: string;
+    error?: string | null;
     options?: string[];
     className?: string;
     colSpan?: number;

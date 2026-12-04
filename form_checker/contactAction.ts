@@ -1,8 +1,8 @@
-import { ContactFormScheme, FormState } from "./FormScheme";
+import { ContactFormScheme } from "./FormScheme";
 import { MessageService } from "@/helpers";
 import { z } from "zod";
 
-export async function contactAction(_:FormState, formData: FormData) {
+export function contactAction(formData: FormData) {
     const contactData = {
         material: formData.get("material"),
         installationStyle: formData.get("installationStyle"),
@@ -24,7 +24,8 @@ export async function contactAction(_:FormState, formData: FormData) {
                 dimensions: errors.dimensions?.[0],
                 description: errors.description?.[0],
             },
-            message: "Un champ n'a pas été renseigné correctement"
+            message: "Un champ n'a pas été renseigné correctement",
+            success: false,
         }
     }
 

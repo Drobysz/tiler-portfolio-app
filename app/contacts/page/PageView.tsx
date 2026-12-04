@@ -2,42 +2,43 @@
 
 import AscendingImagesBackground from "@/components/Backgrounds/AscendingImagesBackground/AscendingImagesBackground"
 import s from "./style.module.scss";
-import { useActionState, useContext, useEffect } from "react";
-import { FormError, FormState } from "@/form_checker/FormScheme";
+import {useContext, SubmitEvent, useState } from "react";
+import { FormError } from "@/form_checker/FormScheme";
 import { contactAction } from "@/form_checker/contactAction";
 import forms from "@/json/contact_form.json";
 import { Input, MainBtn } from "@/components";
-import { CircularProgress } from "@mui/material";
 import { GlobalContext } from "@/app/context/global.context";
 import { useWindowWidth } from "@/hooks";
 
 export const PageView = ()=> {
+    const [errors, setErrors] = useState<FormError | null>();
     const { setNotification } = useContext(GlobalContext);
     const isFormExtended = useWindowWidth(590) as boolean;
 
-    const [state, action, pending] = 
-        useActionState<FormState, FormData>(
-            contactAction, 
-            { errors: {} }
-        );
-    
-    useEffect(()=> {
-        if (state.message) {
+    const handleSubmit = (e: SubmitEvent<HTMLFormElement>)=> {
+        e.preventDefault();
+        setErrors(null);
+
+        const res = contactAction(new FormData(e.currentTarget));
+
+        if (res.message) {
             setNotification({
-                status: state.success ? "success" : "error",
-                text: state.message ?? "unknown"
+                status: res.success ? "success" : "error",
+                text: res.message ?? "unknown"
             });
+
+            if (!res.success) {
+                setErrors(res.errors);
+            }
         }
 
-        if (state.success && state.redirectLink) {
-            window.open(state.redirectLink, "_blank");
+        if (res.success && res.redirectLink) {
+            const opened = window.open(res.redirectLink, "_blank");
+            if (!opened) {
+                window.location.assign(res.redirectLink);
+            }
         }
-    }, [
-        state.success, 
-        state.message, 
-        state.redirectLink,
-        setNotification
-    ])
+    }
 
     return (
          <div className={s.centralize}>
@@ -49,7 +50,7 @@ export const PageView = ()=> {
                     Contact via Whatsapp
                 </h1>
                 <form 
-                    action={action}
+                    onSubmit={handleSubmit}
                     className={s.form_container}
                 >
                     {forms.map(form=>
@@ -60,11 +61,11 @@ export const PageView = ()=> {
                             placeholder={form.placeholder}
                             options={form.options}
                             error={
-                                state.errors 
+                                errors 
                                 && 
-                                state.errors[form.name as keyof FormError]
+                                errors[form.name as keyof FormError]
                                 &&
-                                state.errors[form.name as keyof FormError]
+                                errors[form.name as keyof FormError]
                             }
                             colSpan={
                                 form.name == "description"
@@ -81,12 +82,7 @@ export const PageView = ()=> {
                             size="lg"
                             type="submit"
                         >
-                            {pending 
-                                ? <CircularProgress 
-                                    color="inherit"
-                                    size={30}  
-                                />
-                                : "Contacter"}
+                            Contacter
                         </MainBtn>
                     </div>
                 </form>
