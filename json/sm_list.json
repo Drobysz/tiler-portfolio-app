@@ -2,18 +2,12 @@
     {
         "title": "Instagram",
         "img": "/social/instagram.svg",
-        "link": "https://www.instagram.com/"
+        "link": "https://www.instagram.com/pugetcarrelage/"
     },
 
     {
-        "title": "LinkedIn",
-        "img": "/social/linkedin.svg",
-        "link": "https://linkedin.com/"
-    },
-
-    {
-        "title": "Telegram",
-        "img": "/social/telegram.svg",
-        "link": "https://t.me/gogonga"
+        "title": "Facebook",
+        "img": "/social/facebook.svg",
+        "link": "https://www.facebook.com/profile.php?id=100090241125543"
     }
 ]

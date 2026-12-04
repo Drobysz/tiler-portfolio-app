@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 
 export const ImagesSliderBackground = ({
     images,
+    alts,
     activeIndex,
     direction,
     children,
@@ -75,7 +76,7 @@ export const ImagesSliderBackground = ({
                             fill
                             sizes="100%"
                             className="object-cover"
-                            alt="swiping image"
+                            alt={alts?.[activeIndex] ?? ""}
                         />
                     </motion.div>
                 </motion.div>

@@ -1,3 +1,4 @@
+import { SEO } from "@/helpers/seo";
 import { Metadata } from "next";
 import {
   Hero,
@@ -9,11 +10,7 @@ import {
   Contact,
 } from "./_sections";
 
-export const metadata: Metadata = {
-  title: "Page d'accueil | Carreleur à Étalans, Franche-Comté | DP Carrelage",
-  description:
-    "DP Carrelage réalise la pose de carrelage, faïence, parquet et panneaux décoratifs à Étalans et en Franche-Comté, pour vos sols et vos murs.",
-};
+export const metadata: Metadata = SEO.pageMetadata("home");
 
 export default function Home() {
   return (

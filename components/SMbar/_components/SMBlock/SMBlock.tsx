@@ -59,6 +59,7 @@ export const SMBlock = ({
             >
                 {hovered && <SMtag title={title}/>}
                 <SMicon
+                    title={title}
                     img={img}
                     iconSize={iconSize}
                 />

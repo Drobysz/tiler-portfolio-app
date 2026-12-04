@@ -1,4 +1,6 @@
 import { ContactForm } from "@/types/contact";
+import { BUSINESS } from "@/lib/seo";
+import { SEO } from "./seo";
 
 export class MessageService {
     static sendMessageWhatsapp (data: ContactForm) {
@@ -16,7 +18,8 @@ Description du projet:
 ${data.description}
         `.trim();
 
-        const phone = "33678322060"
+        // wa.me expects the number without "+"
+        const phone = SEO.internationalPhone(BUSINESS.mobilePhone).slice(1);
         const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
         return url;
     }

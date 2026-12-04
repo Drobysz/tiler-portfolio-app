@@ -1,3 +1,4 @@
+import { SEO } from "@/helpers/seo";
 import { monserrat_regular } from "@/fonts/fonts"
 import { cn } from "@/lib/utils"
 import s from "./style.module.scss";
@@ -6,12 +7,13 @@ import { useWindowWidth } from "@/hooks";
 
 export const InfoLine = ()=> {
     const isMoreThen950px = useWindowWidth(950) as boolean;
+    const contacts = SEO.contactLines();
     const listInfo = [
         `DP Carrelage copyright © ${(new Date).getFullYear().toString()}`,
-        "06 78 32 20 60",
-        "didier.puget70@gmail.com",
-        "22 rue de la pissoire",
-        "25580 ETALANS"
+        contacts.phone,
+        contacts.email,
+        contacts.street,
+        contacts.city
     ];
     const listInfoLen = listInfo.length;
 

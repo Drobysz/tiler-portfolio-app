@@ -9,6 +9,7 @@ import { GlidingImageBackgroundProps } from "./GlidingImageBackground.interface"
 
 export const GlidingImageBackground = ({
     img_url,
+    img_alt = "",
     withShadow = false,
     scaling = true,
     className,
@@ -52,7 +53,7 @@ export const GlidingImageBackground = ({
                     // height={1200}
                     sizes="100vw"
                     fill
-                    alt="sliding background image"
+                    alt={img_alt}
                 />
             </motion.div>
             {withShadow &&

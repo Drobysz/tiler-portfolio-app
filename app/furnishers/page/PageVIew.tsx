@@ -42,6 +42,7 @@ export default function PageView() {
     return (
         <ImagesSliderBackground
             images={isDesktop ? posters : mobilePosters}
+            alts={furnishers.map(f => `Univers du fournisseur ${f.name}`)}
             activeIndex={activeIndex}
             direction={direction}
             className="flex justify-center h-[115vh] pb-20"
@@ -56,7 +57,7 @@ export default function PageView() {
                             src={currentProj.logo_src}
                             width={300}
                             height={200}
-                            alt="enterprise logo"
+                            alt={`Logo ${currentProj.name}`}
                         />
                     </div>
                     <div 

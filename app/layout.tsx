@@ -5,6 +5,8 @@ import { GlobalContextProvider } from "./context/global.context";
 import { SmoothScrollContextProvider } from "./layout/SmoothScroll/SmoothScroll";
 import { LayoutOverlays } from "./layout/LayoutOverlays/LayoutOverlays";
 import { cn } from "@/lib/utils";
+import { SEO } from "@/helpers/seo";
+import { JsonLd } from "@/components/JsonLd/JsonLd";
 import { prime_regular } from "@/fonts/fonts";
 import {
   Header,
@@ -13,18 +15,7 @@ import {
   MenuWindow,
 } from "./layout/index";
 
-export const metadata: Metadata = {
-  title: {
-    default: "DP Carrelage | Carreleur à Étalans",
-    template: "%s | DP Carrelage",
-  },
-  description:
-    "Carreleur à Étalans, DP Carrelage réalise vos poses de carrelage, faïence, parquet et panneaux décoratifs en Franche-Comté.",
-  applicationName: "DP Carrelage",
-  verification: {
-    google: "PyKyLvx6SH5tHoVO8pk1Rke0Wm1uXxyvR61dFh7lnJ8",
-  },
-};
+export const metadata: Metadata = SEO.rootMetadata();
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -37,6 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           prime_regular.className,
         )}
       >
+        <JsonLd data={SEO.localBusinessJsonLd()} />
         <GlobalContextProvider>
           <SmoothScrollContextProvider>
             <MenuWindow />

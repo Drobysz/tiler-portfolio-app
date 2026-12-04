@@ -1,14 +1,16 @@
+import { SEO } from "@/helpers/seo";
 import { monserrat_regular } from "@/fonts/fonts"
 import { cn } from "@/lib/utils"
 import s from "./style.module.scss";
 import { Fragment } from "react";
 
 export const InfoList = ()=> {
+    const contacts = SEO.contactLines();
     const listInfo = [
-        "06 78 32 20 60",
-        "didier.puget70@gmail.com",
-        "25580 ETALANS",
-        "22 rue de la pissoire",
+        contacts.phone,
+        contacts.email,
+        contacts.city,
+        contacts.street,
         `DP Carrelage copyright © ${(new Date).getFullYear().toString()}`,
     ];
 
