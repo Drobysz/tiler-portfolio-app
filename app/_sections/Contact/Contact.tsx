@@ -32,7 +32,7 @@ export const Contact = ()=> {
 
                 <ViewReveal className={s.footer}>
                     <p className={s.desc}>
-                        Si mes services vous intéressent en Franche-Comté, je suis toujours à votre disposition.
+                        Si mes services vous intéressent autour de Mâcon et dans l&rsquo;Ain, je suis toujours à votre disposition.
                     </p>
                     <MainBtn
                         withArrow

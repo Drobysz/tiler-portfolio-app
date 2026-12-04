@@ -35,7 +35,7 @@ export const LastProjCard = ()=> {
                             hover && "scale-103"
                         )}
                         src="/last_proj.jpg"
-                        alt="Last project"
+                        alt="Carreleur avec des gants ouvrant une mallette d’outils sur un chantier"
                         fill
                         sizes="272px"
                     />

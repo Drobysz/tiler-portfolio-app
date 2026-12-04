@@ -5,6 +5,7 @@ import { useScroll, useTransform, motion } from "framer-motion";
 import { useRef } from "react";
 import s from "./style.module.scss";
 import Image from "next/image";
+import { SEO } from "@/helpers/seo";
 
 const IMAGES_PER_ROW = 6;
 
@@ -46,7 +47,7 @@ export const Gallery = ()=> {
             <h2
                 className={s.title}
             >
-                Plus que 100 œuvres réalisées
+                Du carrelage pour tous les goûts
             </h2>
             <div
                 ref={ref}
@@ -71,7 +72,7 @@ export const Gallery = ()=> {
                                     width={300}
                                     height={300}
                                     loading="eager"
-                                    alt="gallery image"
+                                    alt={SEO.galleryAlt((rowId * IMAGES_PER_ROW) + listId)}
                                 />
                             </li>
                         )}

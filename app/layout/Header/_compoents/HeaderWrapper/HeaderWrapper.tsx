@@ -31,7 +31,7 @@ export const HeaderWrapper = ({
                     : "none",
                 width: (isNarrowed && isDesktop) ? "fit-content" : "100%",
                 justifyContent: "space-between",
-                y: isNarrowed ? -30 : 0,
+                y: (isNarrowed || !isDesktop) ? -30 : 0,
                 // opacity: direction === "down" ? 0 : 100,
             }}
             transition={{

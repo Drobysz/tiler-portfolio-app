@@ -9,10 +9,13 @@ import {
     SectionOverlays,
     InnerContent,
 } from "./_components";
+import { useWindowWidth } from "@/hooks";
 
 export const Hero = ()=> {
     const refElevator = useRef<HTMLDivElement | null>(null);
     const [narrowed, setNarrowed] = useState(true);
+    
+    const isMobile = !(useWindowWidth(550) as boolean);
     const { scrollY: globalScrollY } = useScroll();
     const { scrollYProgress: localScrollYProgress } = useScroll({
         target: refElevator,
@@ -27,12 +30,15 @@ export const Hero = ()=> {
         };
     });
 
+    const initialClipPathValue = "inset(33.33% 33.33% 33.33% 33.33% round 24px)";
+    const finalClipPathValue = "inset(0% 0% 0% 0% round 24px)";
+
     const insetValue = useTransform(
         localScrollYProgress, 
         [0, 1], 
         [
-            "inset(33.33% 33.33% 33.33% 33.33% round 24px)",
-            "inset(0% 0% 0% 0% round 24px)",
+            initialClipPathValue,
+            finalClipPathValue,
         ]
     );
 
@@ -45,16 +51,18 @@ export const Hero = ()=> {
                 <motion.div
                     className={s.video_container}
                     style={{
-                        clipPath: insetValue
+                        clipPath: isMobile 
+                            ? finalClipPathValue 
+                            : insetValue
                     }}
                 >
                     <VideoPlayer />
                     <SectionOverlays 
-                        isNarrowed={narrowed}
+                        isNarrowed={(narrowed && !isMobile)}
                     />
-                    {!narrowed &&
-                        <InnerContent />
-                    }
+                    <InnerContent 
+                        isVisible={!narrowed || isMobile}
+                    />
                 </motion.div>
             </div>
         </section>

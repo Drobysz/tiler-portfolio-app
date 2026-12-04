@@ -4,11 +4,15 @@ import {
     LastProjCard,
 } from "./_components";
 
-export const InnerContent = ()=> {
+export const InnerContent = ({
+    isVisible,
+}: {
+    isVisible: boolean;
+})=> {
     return (
-        <div className={s.inner_content}>
-            <Title />
-            <LastProjCard />
+        <div className={isVisible ? s.inner_content : "sr-only"}>
+            <Title isVisible={isVisible} />
+            {isVisible && <LastProjCard />}
         </div>
     )
 }

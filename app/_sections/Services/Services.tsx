@@ -30,7 +30,7 @@ export const Values = ()=> {
                                     className={s.image_frame}
                                     width={500}
                                     height={240}
-                                    alt="value tile icon"
+                                    alt={svc.imgAlt}
                                 />
                                 <div className={s.value_block__line_space}>
                                     <div className="opacity-50">

@@ -9,10 +9,16 @@
 .title {
     @apply text-7xl font-semibold
         text-center
+        leading-21
         max-[650px]:text-6xl
         max-[550px]:text-5xl
         max-[445px]:text-4xl
-        max-[340px]:text-3xl;
+        max-[340px]:text-3xl
+
+        max-[650px]:leading-18
+        max-[550px]:leading-16
+        max-[445px]:leading-10
+        max-[340px]:leading-8;
     background: linear-gradient(
         90deg,
         #ff6b00 0%,

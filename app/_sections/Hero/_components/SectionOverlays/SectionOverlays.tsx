@@ -19,7 +19,7 @@ export const SectionOverlays = ({
                     !isNarrowed && "opacity-0"
                 )}
             >
-                Scroll down
+                Défiler vers le bas
             </p>
         </>
     )
