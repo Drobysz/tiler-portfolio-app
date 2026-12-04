@@ -19,7 +19,7 @@ export const GlidingImageBackground = ({
     const containerRef = useRef<HTMLDivElement | null>(null);
     const { scrollYProgress } = useScroll({
         target: containerRef,
-        offset: ["start end", "end 30%"]
+        offset: ["start end", "end 10%"]
     });
     const translateY = useTransform(
         scrollYProgress,
