@@ -1,6 +1,9 @@
+"use client";
+
 import { monserrat_regular } from "@/fonts/fonts"
 import { cn } from "@/lib/utils"
 import s from "./style.module.scss";
+import { DynamicText } from "@/components/animations/Texts/DynamicText/DynamicText";
 
 export const ProjectInfo = ({
     type,
@@ -14,37 +17,47 @@ export const ProjectInfo = ({
     return (
         <div className={s.upper_part}>
             <div className="flex items-center">
-                <h2 className={s.logo_title}>
-                    {type.split(" ").map((w, i)=> 
+                <DynamicText 
+                    className={s.logo_title}
+                    animationKey={type[0]}
+                    as="h2"
+                >
+                    {type.split(" ").map(w => 
                         <span
-                            key={`logo-${name}-${w}-${i}`}
+                            key={`logo-${name}-${w}`}
                         >
                             {w}
                         </span>
                     )}
-                </h2>
+                </DynamicText>
             </div>
             <div 
                 className={s.separator}
             />
             <div className={s.title_container}>
                 <ul className="flex gap-x-8 gap-y-0.5 flex-wrap max-[760px]:gap-x-4">
-                    {tags.map((t, i)=>         
-                        <li 
-                            key={`${name}-${i}`}
+                    {tags.map((t, i) =>         
+                        <DynamicText
+                            key={`tag-${i}`}
+                            animationKey={t}
+                            as="li"
                             className={cn(
                                 monserrat_regular.className,
                                 s.tag
                             )}
                         >
                             {t}
-                        </li>
+                        </DynamicText>
                     )}
                 </ul>
 
-                <h3 className={s.title}>
+                <DynamicText
+                    animationKey={name}
+                    className={s.title}
+                    as="h3"
+                >
                     {name}
-                </h3>
+                </DynamicText>
             </div>
         </div>
     )

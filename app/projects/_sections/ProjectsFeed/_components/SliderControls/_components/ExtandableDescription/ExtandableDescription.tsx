@@ -1,8 +1,15 @@
 "use client";
 
-// import { motion } from "framer-motion";
+import { 
+    motion, 
+    AnimatePresence
+} from "framer-motion";
 // import { cn } from "@/lib/utils"
-import s from "./style.module.scss";
+// import s from "./style.module.scss";
+import {
+    variants,
+    transition,
+} from "./framer-values";
 
 export const ExtandableDescription = ({
     isExtended,
@@ -12,12 +19,20 @@ export const ExtandableDescription = ({
     description: string;
 })=> {
     return (
-        <>
+        <AnimatePresence
+            initial={false}
+        >
             {isExtended &&
-                <p>
+                <motion.p
+                    initial="initial"
+                    animate="animate"
+                    exit="initial"
+                    variants={variants}
+                    transition={transition}
+                >
                     {description}
-                </p>
+                </motion.p>
             }
-        </>
+        </AnimatePresence>
     )
 }
