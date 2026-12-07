@@ -9,7 +9,7 @@ export const SITE = {
     url: "https://dp-carrelage.vercel.app",
     name: "DP Carrelage",
     locale: "fr_FR",
-    googleVerification: "PyKyLvx6SH5tHoVO8pk1Rke0Wm1uXxyvR61dFh7lnJ8",
+    googleVerification: "G4CpAGwy7OEVng4W7uwpp8fvVFN-6thnK6mCszEAa3o",
     shareImage: "/poster.jpg",
     lastModified: "2026-12-04",
 };
