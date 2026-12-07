@@ -1,9 +1,12 @@
+"use client";
+
 import { GlidingImageBackground, MainBtn } from "@/components"
 import s from "./style.module.scss";
 import { SectContainer } from "@/components/containers/SectContainer/SectContainer";
 import { SplitText } from "@/components/animations/Texts/SplitText/SplitText";
 import { SplitByRowsText } from "@/components/animations/Texts/SplitByRowsText/SplitByRowsText";
 import { ViewReveal } from "@/components/animations/ViewReveal/ViewReveal";
+import { redirect } from "next/navigation";
 
 export const Contact = ()=> {
     return (
@@ -38,6 +41,7 @@ export const Contact = ()=> {
                         withArrow
                         size="lg"
                         color="white"
+                        onClick={()=> redirect("/contacts")}
                     >
                         Contact
                     </MainBtn>
