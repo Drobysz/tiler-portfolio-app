@@ -10,6 +10,7 @@ import {
     InnerContent,
 } from "./_components";
 import { useWindowWidth } from "@/hooks";
+import { cn } from "@/lib/utils";
 
 export const Hero = ()=> {
     const refElevator = useRef<HTMLDivElement | null>(null);
@@ -44,7 +45,10 @@ export const Hero = ()=> {
 
     return (
         <section
-            className="px-1.5 h-[250vh]"
+            className={cn(
+                "px-1.5",
+                isMobile ? "h-full" : "h-[250vh]"
+            )}
             ref={refElevator}
         >
             <div className="sticky top-0 pt-1.5">
